@@ -1,0 +1,9 @@
+Preprocessing steps
+
+- bring all datasets into one dataframe (identity_cards are link between player info - personal/medical info)
+- discuss which features will actually be important for predicting how likely a player will be chosen for your big and successful ice hockey team in Austria
+- is data iid: qqplot, for normal data: plot residuals
+- normalization skewness of data
+- cov between different important features
+- missing values: deciding based on missing at random/completely at rand/systematic
+- outliers: determine what kind of outliers?
